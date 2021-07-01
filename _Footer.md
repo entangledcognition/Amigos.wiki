@@ -1,4 +1,4 @@
 # Screens
 
 ## Dashboard
-![](https://www.figma.com/file/uYRUMVyMzICZ5WE2251Qpg/Untitled?node-id=2%3A1)
+![](WhatsApp Image 2021-07-01 at 8.39.41 PM.jpeg)
